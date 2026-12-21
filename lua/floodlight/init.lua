@@ -16,7 +16,7 @@ local M = {}
 --- @type FloodlightConfig
 local default_config = {
     colors = {
-        dim = { fg = "NvimLightGrey4" },
+        dim = { link = "Dimmed" },
         primary = { fg = "NvimLightGreen" },
         secondary = { fg = "NvimLightCyan" },
     },
